@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SAKURA KOREA HYUNDAI KIA - katalog sparepart Hyundai dan Kia. Pesan mudah melalui WhatsApp.">
+<title>SAKURA KOREA | Hyundai & Kia Spareparts</title>
+<style>
+:root{--navy:#142b45;--navy2:#203e5d;--red:#bd2638;--pink:#f4c6d2;--ink:#172536;--muted:#667587;--bg:#f4f6f8;--line:#e4e9ee;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit}
+.topbar{background:var(--navy);color:#fff;padding:9px 5%;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 3px 16px #10263c12}
+.nav{max-width:1180px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px}.flower{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:#fff0f3;color:var(--red);font-size:27px}
+.brand strong{display:block;color:var(--navy);font-size:19px;letter-spacing:1.5px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.6px;margin-top:3px}
+.navlinks{display:flex;align-items:center;gap:22px;font-size:13px;font-weight:700;color:#405166}.cartbtn,.primary{border:0;border-radius:9px;background:var(--red);color:#fff;padding:12px 16px;font-weight:700;cursor:pointer}
+.cartbtn span{background:#fff;color:var(--red);border-radius:20px;padding:2px 7px;margin-left:5px}
+.hero{background:linear-gradient(115deg,#10263e 0%,#1e4263 70%,#8e2438 140%);color:#fff;overflow:hidden}
+.hero-inner{max-width:1180px;margin:auto;padding:68px 22px 72px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px}
+.eyebrow{color:#f3b9c8;font-size:12px;font-weight:bold;letter-spacing:2px}.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.07;margin:14px 0}.hero p{color:#dce6ef;line-height:1.7;max-width:540px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.secondary{border:1px solid #ffffff80;border-radius:9px;color:#fff;padding:12px 16px;font-weight:700}
+.hero-art{min-height:245px;border:1px solid #ffffff35;border-radius:22px;background:linear-gradient(145deg,#ffffff16,#ffffff05);display:flex;align-items:center;justify-content:center;text-align:center;padding:25px}
+.hero-art .car{font-size:86px;filter:grayscale(1) brightness(0) invert(1)}.hero-art strong{display:block;font-size:22px;letter-spacing:2px;margin-top:12px}.hero-art small{color:#dce6ef;letter-spacing:2px}
+.wrap{max-width:1180px;margin:auto;padding:46px 22px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}.section-head h2{margin:0;color:var(--navy);font-size:27px}.section-head p{margin:7px 0 0;color:var(--muted);font-size:14px}
+.searchrow{display:flex;gap:10px;margin-bottom:18px}.searchrow input{flex:1;min-width:0;border:1px solid var(--line);border-radius:9px;padding:13px 15px;background:#fff}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.filter{border:1px solid var(--line);background:#fff;border-radius:30px;padding:8px 13px;color:#506174;cursor:pointer;font-size:12px}.filter.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 5px 18px #10263c08}
+.product-art{height:155px;background:linear-gradient(135deg,#edf1f5,#fafbfc);display:grid;place-items:center;color:var(--navy);font-size:54px}
+.product-body{padding:16px;display:flex;flex-direction:column;flex:1}.tag{font-size:10px;color:var(--red);font-weight:bold;letter-spacing:1px;text-transform:uppercase}.product h3{font-size:16px;margin:8px 0}.desc{font-size:12px;line-height:1.5;color:var(--muted);min-height:36px}.sku{font-size:11px;color:#7c8996;margin-top:8px}.price{font-size:17px;color:var(--navy);font-weight:800;margin:13px 0}.product-actions{display:flex;gap:8px;margin-top:auto}.product-actions button{flex:1;padding:10px 8px;border-radius:8px;border:0;cursor:pointer;font-size:12px;font-weight:700}.add{background:var(--navy);color:#fff}.ask{background:#eef2f6;color:var(--navy)}
+.note{margin-top:20px;padding:13px 15px;border-radius:9px;background:#fff8e8;color:#77591c;font-size:12px;line-height:1.6;border:1px solid #f1dfb6}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}.feature b{display:block;color:var(--navy);margin:9px 0}.feature p{font-size:13px;line-height:1.6;color:var(--muted);margin:0}
+.contact{background:var(--navy);color:#fff}.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact h2{font-size:28px;margin:0 0 12px}.contact p{color:#d6e0e9;line-height:1.7;font-size:14px}.contact-card{background:#ffffff12;border:1px solid #ffffff25;border-radius:13px;padding:20px;line-height:1.9;font-size:14px}
+footer{background:#0d1e30;color:#aebdca;padding:20px 5%;font-size:12px;text-align:center}
+.overlay{position:fixed;inset:0;background:#09182780;z-index:40;display:none}.overlay.show{display:block}.drawer{position:absolute;right:0;top:0;height:100%;width:min(460px,100%);background:#fff;padding:22px;overflow:auto;box-shadow:-10px 0 30px #0002}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.drawer-head h2{margin:0;color:var(--navy)}.close{border:0;background:#eef2f6;border-radius:8px;padding:8px 11px;cursor:pointer}
+.cartline{display:grid;grid-template-columns:1fr auto;gap:10px;padding:15px 0;border-bottom:1px solid var(--line)}.cartline small{display:block;color:var(--muted);margin-top:5px}.qty{display:flex;align-items:center;gap:8px;margin-top:9px}.qty button{border:1px solid var(--line);background:#fff;border-radius:6px;width:27px;height:27px;cursor:pointer}
+.total{display:flex;justify-content:space-between;font-weight:800;font-size:18px;padding:18px 0}.checkout label{display:block;font-size:12px;font-weight:bold;margin:12px 0 5px}.checkout input,.checkout textarea{width:100%;border:1px solid var(--line);border-radius:8px;padding:11px}.checkout textarea{min-height:65px;resize:vertical}.checkout .primary{width:100%;margin-top:15px}.empty{padding:35px 5px;text-align:center;color:var(--muted);font-size:14px}
+@media(max-width:760px){.navlinks{display:none}.hero-inner{grid-template-columns:1fr;padding-top:48px}.hero-art{min-height:180px}.grid{grid-template-columns:repeat(2,1fr)}.contact .wrap{grid-template-columns:1fr}.features{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}}
+@media(max-width:440px){.grid{grid-template-columns:1fr}.product-art{height:135px}.topbar{justify-content:center;text-align:center}}
+</style>
+</head>
+<body>
+<div class="topbar"><span>Spesialis Sparepart Hyundai & Kia</span><span>WhatsApp: 0852 1858 0300</span></div>
+<header><nav class="nav">
+  <a class="brand" href="#"><span class="flower">✿</span><span><strong>SAKURA KOREA</strong><small>HYUNDAI & KIA SPAREPARTS</small></span></a>
+  <div class="navlinks"><a href="#home">HOME</a><a href="#produk">PRODUK</a><a href="#tentang">TENTANG KAMI</a><a href="#kontak">KONTAK</a></div>
+  <button class="cartbtn" onclick="openCart()">🛒 Keranjang <span id="cartCount">0</span></button>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+  <div><div class="eyebrow">KOREAN AUTOMOTIVE PARTS</div><h1>Temukan Sparepart<br>Hyundai & Kia Anda.</h1><p>Katalog sparepart untuk kendaraan Hyundai dan Kia. Cari produk, masukkan ke keranjang, lalu kirim permintaan pesanan langsung melalui WhatsApp.</p><div class="hero-actions"><a class="primary" href="#produk">JELAJAHI PRODUK</a><a class="secondary" href="#kontak">HUBUNGI TOKO</a></div></div>
+  <div class="hero-art"><div><div class="car">🚘</div><strong>SAKURA KOREA</strong><small>HYUNDAI • KIA</small></div></div>
+</div></section>
+<section class="wrap" id="produk">
+  <div class="section-head"><div><div class="eyebrow">PRODUCT CATALOG</div><h2>Temukan Produk</h2><p>Pilih kategori atau cari nama dan kode sparepart.</p></div></div>
+  <div class="searchrow"><input id="search" placeholder="Cari nama produk atau kode part..." oninput="renderProducts()"></div>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="products"></div>
+  <div class="note"><b>Informasi katalog:</b> Produk, kode, harga, dan kecocokan kendaraan pada versi demo ini adalah contoh. Silakan perbarui sesuai barang, nomor part, harga, dan aplikasi kendaraan yang benar sebelum website dipublikasikan untuk pelanggan.</div>
+</section>
+<section class="wrap" id="tentang">
+  <div class="section-head"><div><div class="eyebrow">WHY SAKURA KOREA</div><h2>Belanja Sparepart Lebih Mudah</h2><p>Kami membantu pelanggan menemukan kebutuhan sparepart Hyundai dan Kia.</p></div></div>
+  <div class="features">
+    <div class="feature"><div style="font-size:25px">🔎</div><b>Katalog Mudah Dicari</b><p>Temukan produk berdasarkan nama, kategori, atau kode part.</p></div>
+    <div class="feature"><div style="font-size:25px">🛒</div><b>Keranjang Praktis</b><p>Kumpulkan beberapa produk dalam satu daftar pesanan.</p></div>
+    <div class="feature"><div style="font-size:25px">💬</div><b>Pesan via WhatsApp</b><p>Kirim detail permintaan pesanan langsung ke toko untuk konfirmasi.</p></div>
+  </div>
+</section>
+<section class="contact" id="kontak"><div class="wrap">
+  <div><div class="eyebrow">CONTACT & LOCATION</div><h2>SAKURA KOREA<br>HYUNDAI KIA</h2><p>Silakan hubungi kami untuk menanyakan ketersediaan barang, kecocokan nomor part, harga, dan pengiriman.</p><a class="primary" href="https://wa.me/6285218580300" target="_blank" rel="noopener">CHAT WHATSAPP</a></div>
+  <div class="contact-card"><b>📍 Alamat Toko</b><br>Pasar Mobil Kemayoran<br>Blok A No. 55–56, RW.10<br>Pademangan Timur, Kecamatan Pademangan<br>Jakarta Utara, DKI Jakarta 10610<br><br><b>☎ WhatsApp</b><br>0852 1858 0300</div>
+</div></section>
+</main>
+<footer>© <span id="year"></span> SAKURA KOREA HYUNDAI KIA · Sparepart Hyundai & Kia</footer>
+<div class="overlay" id="overlay" onclick="overlayClick(event)"><aside class="drawer">
+  <div class="drawer-head"><h2>Keranjang Belanja</h2><button class="close" onclick="closeCart()">Tutup ✕</button></div>
+  <div id="cartItems"></div><div id="cartSummary"></div>
+  <form class="checkout" id="checkout" onsubmit="checkoutWhatsApp(event)" style="display:none">
+    <h3>Data Pemesan</h3>
+    <label for="custName">Nama lengkap *</label><input id="custName" required placeholder="Nama Anda">
+    <label for="custPhone">Nomor telepon *</label><input id="custPhone" required type="tel" placeholder="08xxxxxxxxxx">
+    <label for="custAddress">Alamat pengiriman *</label><textarea id="custAddress" required placeholder="Alamat lengkap penerima"></textarea>
+    <label for="custNote">Catatan (opsional)</label><textarea id="custNote" placeholder="Tipe mobil, tahun, nomor rangka/part, atau pertanyaan"></textarea>
+    <button class="primary" type="submit">KIRIM PESANAN VIA WHATSAPP</button>
+  </form>
+</aside></div>
+<script>
+const WA_NUMBER = "6285218580300";
+const products = [
+ {id:1,name:"Shock Breaker Depan",category:"Suspension",sku:"CONTOH-SK-001",fit:"Aplikasi kendaraan perlu dikonfirmasi",price:450000,icon:"🔧"},
+ {id:2,name:"Seal Kit Power Steering",category:"Steering",sku:"CONTOH-SK-002",fit:"Hyundai Trajet — verifikasi nomor part",price:125000,icon:"⚙️"},
+ {id:3,name:"Brake Pad Set",category:"Brake",sku:"CONTOH-SK-003",fit:"Aplikasi kendaraan perlu dikonfirmasi",price:275000,icon:"🛞"},
+ {id:4,name:"Engine Mounting",category:"Engine",sku:"CONTOH-SK-004",fit:"Aplikasi kendaraan perlu dikonfirmasi",price:350000,icon:"🔩"},
+ {id:5,name:"Radiator Fan Motor",category:"Cooling",sku:"CONTOH-SK-005",fit:"Aplikasi kendaraan perlu dikonfirmasi",price:525000,icon:"❄️"},
+ {id:6,name:"Tie Rod End",category:"Steering",sku:"CONTOH-SK-006",fit:"Aplikasi kendaraan perlu dikonfirmasi",price:185000,icon:"🧰"}
+];
+let cart = {};
+let activeCategory = "Semua";
+const categories = ["Semua",...new Set(products.map(p=>p.category))];
+const rupiah = n => new Intl.NumberFormat("id-ID",{style:"currency",currency:"IDR",maximumFractionDigits:0}).format(n);
+function renderFilters(){document.getElementById("filters").innerHTML=categories.map(c=>`<button class="filter ${c===activeCategory?"active":""}" onclick="setCategory('${c}')">${c}</button>`).join("")}
+function setCategory(c){activeCategory=c;renderFilters();renderProducts()}
+function renderProducts(){
+ const q=document.getElementById("search").value.toLowerCase();
+ const list=products.filter(p=>(activeCategory==="Semua"||p.category===activeCategory)&&(`${p.name} ${p.sku} ${p.category} ${p.fit}`).toLowerCase().includes(q));
+ document.getElementById("products").innerHTML=list.length?list.map(p=>`<article class="product"><div class="product-art">${p.icon}</div><div class="product-body"><div class="tag">${p.category}</div><h3>${p.name}</h3><div class="desc">${p.fit}</div><div class="sku">Kode: ${p.sku}</div><div class="price">${rupiah(p.price)}</div><div class="product-actions"><button class="add" onclick="addToCart(${p.id})">+ Keranjang</button><button class="ask" onclick="askProduct(${p.id})">Tanya</button></div></div></article>`).join(""):`<div class="empty">Produk tidak ditemukan.</div>`;
+}
+function addToCart(id){cart[id]=(cart[id]||0)+1;updateCart();const b=document.getElementById("cartCount");b.textContent=Object.values(cart).reduce((a,b)=>a+b,0)}
+function updateCart(){
+ const entries=Object.entries(cart).filter(([id,q])=>q>0);
+ document.getElementById("cartCount").textContent=entries.reduce((a,[id,q])=>a+q,0);
+ const items=document.getElementById("cartItems"),summary=document.getElementById("cartSummary"),form=document.getElementById("checkout");
+ if(!entries.length){items.innerHTML='<div class="empty">Keranjang masih kosong.<br>Silakan pilih produk dari katalog.</div>';summary.innerHTML="";form.style.display="none";return}
+ let total=0;
+ items.innerHTML=entries.map(([id,q])=>{const p=products.find(x=>x.id==id),sub=p.price*q;total+=sub;return `<div class="cartline"><div><b>${p.name}</b><small>${p.sku} · ${rupiah(p.price)}</small><div class="qty"><button onclick="changeQty(${id},-1)">−</button><b>${q}</b><button onclick="changeQty(${id},1)">+</button><button class="close" onclick="removeItem(${id})">Hapus</button></div></div><b>${rupiah(sub)}</b></div>`}).join("");
+ summary.innerHTML=`<div class="total"><span>Total sementara</span><span>${rupiah(total)}</span></div><div class="note">Total belum termasuk ongkos kirim. Harga dan ketersediaan akan dikonfirmasi oleh toko melalui WhatsApp.</div>`;
+ form.style.display="block";
+}
+function changeQty(id,d){cart[id]=Math.max(0,(cart[id]||0)+d);if(!cart[id])delete cart[id];updateCart()}
+function removeItem(id){delete cart[id];updateCart()}
+function openCart(){updateCart();document.getElementById("overlay").classList.add("show")}
+function closeCart(){document.getElementById("overlay").classList.remove("show")}
+function overlayClick(e){if(e.target.id==="overlay")closeCart()}
+function askProduct(id){const p=products.find(x=>x.id===id);const msg=`Halo SAKURA KOREA HYUNDAI KIA, saya ingin menanyakan ${p.name} (${p.sku}). Mohon informasi kecocokan, ketersediaan, dan harga. Terima kasih.`;window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank")}
+function checkoutWhatsApp(e){
+ e.preventDefault();const entries=Object.entries(cart).filter(([id,q])=>q>0);if(!entries.length)return;
+ let total=0;const lines=entries.map(([id,q])=>{const p=products.find(x=>x.id==id);total+=p.price*q;return `- ${p.name} | ${p.sku} | ${q} pcs | ${rupiah(p.price*q)}`});
+ const msg=`PESANAN BARU - SAKURA KOREA HYUNDAI KIA\n\nNama: ${document.getElementById("custName").value}\nTelepon: ${document.getElementById("custPhone").value}\nAlamat: ${document.getElementById("custAddress").value}\n\nProduk:\n${lines.join("\n")}\n\nTotal sementara: ${rupiah(total)}\nOngkir: mohon konfirmasi\nCatatan: ${document.getElementById("custNote").value||"-"}\n\nMohon konfirmasi stok, kecocokan part, harga final, dan pembayaran. Terima kasih.`;
+ window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank");
+}
+document.getElementById("year").textContent=new Date().getFullYear();
+renderFilters();renderProducts();updateCart();
+</script>
+</body></html>
