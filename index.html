@@ -94,7 +94,7 @@ const products = [
  {id:4,name:"Engine Mounting",category:"Engine",sku:"CONTOH-SK-004",fit:"Aplikasi kendaraan perlu dikonfirmasi",price:350000,icon:"🔩"},
  {id:5,name:"Radiator Fan Motor",category:"Cooling",sku:"CONTOH-SK-005",fit:"Aplikasi kendaraan perlu dikonfirmasi",price:525000,icon:"❄️"},
  {id:6,name:"Tie Rod End",category:"Steering",sku:"CONTOH-SK-006",fit:"Aplikasi kendaraan perlu dikonfirmasi",price:185000,icon:"🧰"},
- {id:7,name:"Master Kopling Bawah",category:"Kopling",sku:"Belum tersedia",fit:"Hyundai All New Tucson, KIA All New Sportage, Hyundai Trajet, Hyundai Matrix, Hyundai Santafe SM",price:240000,icon:"🔧"}
+ {id:7,name:"Master Kopling Bawah",category:"Kopling",sku:"Belum tersedia",fit:"Hyundai All New Tucson, KIA All New Sportage, Hyundai Trajet, Hyundai Matrix, Hyundai Santafe SM",price:240000,icon:"🔧",image:"id-11134207-7rbk2-m9wpnff8otqq89.jpg"}
 ];
 let cart = {};
 let activeCategory = "Semua";
@@ -105,7 +105,7 @@ function setCategory(c){activeCategory=c;renderFilters();renderProducts()}
 function renderProducts(){
  const q=document.getElementById("search").value.toLowerCase();
  const list=products.filter(p=>(activeCategory==="Semua"||p.category===activeCategory)&&(`${p.name} ${p.sku} ${p.category} ${p.fit}`).toLowerCase().includes(q));
- document.getElementById("products").innerHTML=list.length?list.map(p=>`<article class="product"><div class="product-art">${p.icon}</div><div class="product-body"><div class="tag">${p.category}</div><h3>${p.name}</h3><div class="desc">${p.fit}</div><div class="sku">Kode: ${p.sku}</div><div class="price">${rupiah(p.price)}</div><div class="product-actions"><button class="add" onclick="addToCart(${p.id})">+ Keranjang</button><button class="ask" onclick="askProduct(${p.id})">Tanya</button></div></div></article>`).join(""):`<div class="empty">Produk tidak ditemukan.</div>`;
+ document.getElementById("products").innerHTML=list.length?list.map(p=>`<article class="product"><div class="product-art">${p.image ? `<img src="${p.image}" alt="${p.name}" style="width:100%;height:100%;object-fit:contain;">` : p.icon}</div><div class="product-body"><div class="tag">${p.category}</div><h3>${p.name}</h3><div class="desc">${p.fit}</div><div class="sku">Kode: ${p.sku}</div><div class="price">${rupiah(p.price)}</div><div class="product-actions"><button class="add" onclick="addToCart(${p.id})">+ Keranjang</button><button class="ask" onclick="askProduct(${p.id})">Tanya</button></div></div></article>`).join(""):`<div class="empty">Produk tidak ditemukan.</div>`;
 }
 function addToCart(id){cart[id]=(cart[id]||0)+1;updateCart();const b=document.getElementById("cartCount");b.textContent=Object.values(cart).reduce((a,b)=>a+b,0)}
 function updateCart(){
